@@ -1,0 +1,1 @@
+# mtgcardCcollection-mac
